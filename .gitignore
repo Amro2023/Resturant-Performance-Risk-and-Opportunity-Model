@@ -15,6 +15,12 @@ src/
 # Raw/external/large data
 data/raw/
 data/external/
+data/processed/yelp_us_restaurant_reviews_filtered.jsonl
+data/processed/yelp_us_restaurant_reviews_sampled_100_per_business.csv
+data/processed/yelp_us_restaurant_reviews_sampled_100_per_business.parquet
+data/processed/yelp_business_review_sentiment_summary.parquet
+data/processed/yelp_us_restaurants.csv
+data/processed/yelp_us_restaurant_business_ids.csv
 
 # Outputs not needed for dashboard deployment
 outputs/
